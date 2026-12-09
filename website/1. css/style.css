@@ -70,11 +70,23 @@ body {
 
 /* HEADER */
 
+
 header {
-    background: linear-gradient(135deg, #102a43, #1c4966);
+    background:
+        linear-gradient(
+            rgba(16, 42, 67, 0.78),
+            rgba(16, 42, 67, 0.78)
+        ),
+        url("../2.%20js/1.%20images/hero-classroom.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
     color: var(--white);
     text-align: center;
-    padding: 75px 20px;
+    padding: 100px 20px;
+    min-height: 420px;
 }
 
 header h1 {
