@@ -1,1 +1,80 @@
 
+/* SHOGOYE ACADEMY - WEBSITE DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #243047;
+    background: #ffffff;
+}
+
+header {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 18px;
+    color: #e8c76a;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+main h2 {
+    color: #102a43;
+    margin: 25px 0 12px;
+}
+
+main p {
+    margin-bottom: 20px;
+}
+
+a {
+    display: inline-block;
+    background: #d4a72c;
+    color: #102a43;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+a:hover {
+    background: #edc95e;
+}
+
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    header {
+        padding: 50px 15px;
+    }
+}
+
