@@ -1,5 +1,16 @@
 
-/* SHOGOYE ACADEMY - WEBSITE DESIGN */
+/* =================================
+   SHOGOYE ACADEMY
+   PROFESSIONAL WEBSITE STYLESHEET
+================================= */
+
+:root {
+    --navy: #102a43;
+    --gold: #d4a72c;
+    --white: #ffffff;
+    --light: #f4f7fb;
+    --text: #344054;
+}
 
 * {
     margin: 0;
@@ -7,94 +18,34 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behaviour: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
-    line-height: 1.6;
-    color: #243047;
-    background: #ffffff;
+    line-height: 1.7;
+    color: var(--text);
+    background: var(--white);
 }
 
-header {
-    background: #102a43;
-    color: white;
-    text-align: center;
-    padding: 70px 20px;
-}
-
-header h1 {
-    font-size: 42px;
-    margin-bottom: 12px;
-}
-
-header p {
-    font-size: 18px;
-    color: #e8c76a;
-}
-
-main {
-    max-width: 1100px;
-    margin: auto;
-    padding: 50px 20px;
-}
-
-main h2 {
-    color: #102a43;
-    margin: 25px 0 12px;
-}
-
-main p {
-    margin-bottom: 20px;
-}
-
-a {
-    display: inline-block;
-    background: #d4a72c;
-    color: #102a43;
-    padding: 12px 25px;
-    text-decoration: none;
-    border-radius: 6px;
-    font-weight: bold;
-}
-
-a:hover {
-    background: #edc95e;
-}
-
-footer {
-    background: #102a43;
-    color: white;
-    text-align: center;
-    padding: 22px;
-    margin-top: 40px;
-}
-
-@media (max-width: 600px) {
-    header h1 {
-        font-size: 30px;
-    }
-
-    header {
-        padding: 50px 15px;
-    }
-}
-
-
-/* NAVIGATION MENU */
+/* NAVIGATION */
 
 .navbar {
-    background: #ffffff;
+    background: var(--white);
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 18px 6%;
+    gap: 20px;
     flex-wrap: wrap;
-    gap: 15px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
 }
 
 .logo {
-    color: #102a43;
-    font-size: 20px;
-    font-weight: bold;
+    color: var(--navy);
+    font-size: 21px;
+    font-weight: 800;
 }
 
 .nav-links {
@@ -105,12 +56,144 @@ footer {
 }
 
 .nav-links a {
+    display: inline-block;
     background: none;
-    color: #102a43;
+    color: var(--navy);
     padding: 5px;
+    text-decoration: none;
     font-weight: 600;
 }
 
 .nav-links a:hover {
-    color: #d4a72c;
+    color: var(--gold);
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #102a43, #1c4966);
+    color: var(--white);
+    text-align: center;
+    padding: 75px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+    line-height: 1.2;
+}
+
+header p {
+    font-size: 18px;
+    color: #f2d47d;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 55px 25px;
+}
+
+main h2 {
+    color: var(--navy);
+    font-size: 27px;
+    margin: 30px 0 12px;
+}
+
+main h3 {
+    color: var(--gold);
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+main p {
+    margin-bottom: 18px;
+}
+
+main ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+/* CONTENT SECTIONS */
+
+section {
+    background: var(--light);
+    padding: 28px;
+    margin: 25px 0;
+    border-radius: 12px;
+    border-left: 4px solid var(--gold);
+}
+
+/* BUTTONS */
+
+main a {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+main a:hover {
+    background: var(--navy);
+    color: var(--white);
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    header {
+        padding: 55px 18px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    main {
+        padding: 35px 18px;
+    }
+
+    main h2 {
+        font-size: 23px;
+    }
+
+    section {
+        padding: 20px;
+    }
 }
