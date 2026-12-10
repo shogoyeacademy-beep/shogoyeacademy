@@ -227,3 +227,54 @@ footer p {
     border-radius: 10px;
     margin-bottom: 18px;
 }
+/* RESPONSIVE DESIGN */
+
+/* Tablets and smaller screens */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    header {
+        padding: 60px 15px;
+        min-height: 350px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 25px 15px;
+    }
+
+    .subject-image {
+        max-width: 100%;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    .logo img {
+        max-width: 130px;
+    }
+
+    section {
+        padding: 20px 10px;
+    }
+}
