@@ -1,15 +1,21 @@
 
 /* =================================
    SHOGOYE ACADEMY
-   PROFESSIONAL WEBSITE STYLESHEET
+   PROFESSIONAL DESIGN SYSTEM
 ================================= */
 
 :root {
     --navy: #102a43;
+    --navy-dark: #0a1c2e;
+    --navy-light: #183e5c;
     --gold: #d4a72c;
+    --gold-light: #f2d47d;
     --white: #ffffff;
     --light: #f4f7fb;
     --text: #344054;
+    --muted: #667085;
+    --border: #e4e9f0;
+    --shadow: 0 8px 25px rgba(16, 42, 67, 0.09);
 }
 
 * {
@@ -19,10 +25,12 @@
 }
 
 html {
+    scroll-behaviour: smooth;
     scroll-behavior: smooth;
 }
+
 body {
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     line-height: 1.7;
     color: var(--text);
     background: var(--white);
@@ -35,16 +43,29 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 6%;
+    padding: 16px 6%;
     gap: 20px;
     flex-wrap: wrap;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    box-shadow: 0 3px 15px rgba(16, 42, 67, 0.08);
+    border-bottom: 3px solid var(--gold);
 }
 
 .logo {
     color: var(--navy);
     font-size: 21px;
     font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    display: block;
+    max-width: 180px;
+    max-height: 65px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
 }
 
 .nav-links {
@@ -52,49 +73,56 @@ body {
     list-style: none;
     gap: 22px;
     flex-wrap: wrap;
+    align-items: center;
 }
 
 .nav-links a {
     display: inline-block;
     background: none;
     color: var(--navy);
-    padding: 5px;
+    padding: 7px 5px;
     text-decoration: none;
-    font-weight: 600;
+    font-weight: 700;
+    transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
     color: var(--gold);
 }
 
-/* HEADER */
-
+/* HEADER AND HERO */
 
 header {
     background:
         linear-gradient(
-            rgba(16, 42, 67, 0.78),
+            rgba(10, 28, 46, 0.82),
             rgba(16, 42, 67, 0.78)
         ),
-url("../js/Images/hero-classroom.jpg");    background-size: cover;
+        url("../js/Images/hero-classroom.jpg");
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     color: var(--white);
     text-align: center;
     padding: 100px 20px;
     min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 header h1 {
     font-size: 42px;
-    margin-bottom: 12px;
+    margin-bottom: 15px;
     line-height: 1.2;
+    color: var(--white);
 }
 
 header p {
     font-size: 18px;
-    color: #f2d47d;
+    color: var(--gold-light);
+    max-width: 750px;
 }
 
 /* MAIN CONTENT */
@@ -112,7 +140,7 @@ main h2 {
 }
 
 main h3 {
-    color: var(--gold);
+    color: var(--navy);
     font-size: 23px;
     margin: 15px 0;
 }
@@ -126,27 +154,82 @@ main ul {
     margin-bottom: 20px;
 }
 
+main li {
+    margin-bottom: 8px;
+}
+
 /* CONTENT SECTIONS */
 
 section {
     background: var(--light);
-    padding: 28px;
-    margin: 25px 0;
+    padding: 30px;
+    margin: 28px 0;
     border-radius: 12px;
     border-left: 4px solid var(--gold);
 }
 
-/* BUTTONS */
+section h2,
+section h3 {
+    color: var(--navy);
+}
+
+/* SUBJECT AND LEARNING CARDS */
+
+.subject-card,
+.learning-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    margin: 18px 0;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.subject-card:hover,
+.learning-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(16, 42, 67, 0.13);
+}
+
+/* IMAGES */
+
+.subject-image,
+.hero-image,
+.content-image {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.subject-image {
+    max-height: 280px;
+    margin-bottom: 18px;
+}
+
+.hero-image {
+    height: 350px;
+    margin: 20px auto;
+}
+
+.content-image {
+    height: 230px;
+    max-width: 450px;
+    margin: 18px auto;
+}
+
+/* BUTTONS AND LINKS */
 
 main a {
     display: inline-block;
     background: var(--gold);
     color: var(--navy);
-    padding: 13px 25px;
+    padding: 12px 24px;
     text-decoration: none;
     border-radius: 6px;
     font-weight: bold;
-    transition: 0.3s ease;
+    transition: background 0.3s ease, color 0.3s ease;
 }
 
 main a:hover {
@@ -157,24 +240,35 @@ main a:hover {
 /* FOOTER */
 
 footer {
-    background: var(--navy);
+    background: var(--navy-dark);
     color: var(--white);
     text-align: center;
-    padding: 30px 20px;
+    padding: 35px 20px;
     margin-top: 40px;
+    border-top: 4px solid var(--gold);
 }
 
 footer p {
     margin: 5px 0;
 }
 
-/* MOBILE RESPONSIVENESS */
+footer a {
+    color: var(--gold-light);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--white);
+}
+
+/* TABLETS AND SMALLER SCREENS */
 
 @media (max-width: 768px) {
 
     .navbar {
         flex-direction: column;
         text-align: center;
+        padding: 15px;
     }
 
     .nav-links {
@@ -183,7 +277,8 @@ footer p {
     }
 
     header {
-        padding: 55px 18px;
+        padding: 60px 18px;
+        min-height: 350px;
     }
 
     header h1 {
@@ -203,63 +298,43 @@ footer p {
     }
 
     section {
-        padding: 20px;
-    }
-}
-/* ACADEMY LOGO */
-
-.logo img {
-    display: block;
-    max-width: 180px;
-    max-height: 65px;
-    width: auto;
-    height: auto;
-    object-fit: contain;
-}
-/* SUBJECT AND LEARNING IMAGES */
-
-.subject-image {
-    width: 100%;
-    max-height: 280px;
-    object-fit: cover;
-    border-radius: 10px;
-    margin-bottom: 18px;
-}
-/* RESPONSIVE DESIGN */
-
-/* Tablets and smaller screens */
-@media (max-width: 768px) {
-    .navbar {
-        flex-direction: column;
-        padding: 15px;
-    }
-
-    .nav-links {
-        flex-direction: column;
-        gap: 12px;
-        text-align: center;
-    }
-
-    header {
-        padding: 60px 15px;
-        min-height: 350px;
-    }
-
-    header h1 {
-        font-size: 30px;
-    }
-
-    section {
-        padding: 25px 15px;
+        padding: 22px;
     }
 
     .subject-image {
         max-width: 100%;
     }
+
+    .hero-image {
+        height: 260px;
+    }
+
+    .content-image {
+        height: 210px;
+    }
 }
 
-/* Mobile phones */
+/* MOBILE PHONES */
+
 @media (max-width: 480px) {
+
+    .navbar {
+        padding: 12px;
+    }
+
+    .nav-links {
+        gap: 7px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 50px 15px;
+        min-height: 300px;
+    }
+
     header h1 {
         font-size: 25px;
     }
@@ -273,26 +348,19 @@ footer p {
     }
 
     section {
-        padding: 20px 10px;
+        padding: 20px 14px;
     }
-}
 
-/* HERO IMAGE SIZE */
-.hero-image {
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-    display: block;
-    border-radius: 12px;
-}
+    .hero-image {
+        height: 210px;
+    }
 
-/* CONTENT IMAGES */
-.content-image {
-    width: 100%;
-    max-width: 450px;
-    height: 230px;
-    object-fit: cover;
-    display: block;
-    border-radius: 10px;
-    margin: 15px auto;
+    .content-image {
+        height: 180px;
+    }
+
+    .subject-card,
+    .learning-card {
+        padding: 16px;
+    }
 }
