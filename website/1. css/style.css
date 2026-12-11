@@ -225,6 +225,27 @@ section h3 {
 
 /* BUTTONS AND LINKS */
 
+/* HERO ENROL BUTTON */
+
+.enrol-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 15px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+    border: 2px solid var(--gold);
+    transition: all 0.3s ease;
+}
+
+.enrol-btn:hover {
+    background: var(--white);
+    color: var(--navy);
+    border-color: var(--white);
+}
+
 main a {
     display: inline-block;
     background: var(--gold);
