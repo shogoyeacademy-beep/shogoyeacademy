@@ -399,3 +399,19 @@ footer a:hover {
         padding: 16px;
     }
 }
+
+/* CONSISTENT NAVIGATION LOGO SIZE */
+
+.navbar .logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
