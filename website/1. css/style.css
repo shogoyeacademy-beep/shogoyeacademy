@@ -400,11 +400,13 @@ footer a:hover {
     }
 }
 
+
 /* CONSISTENT NAVIGATION LOGO SIZE */
 
 .navbar .logo img {
-    width: 45px;
-    height: 45px;
+    width: auto;
+    height: 65px;
+    max-width: 180px;
     object-fit: contain;
     display: block;
     flex-shrink: 0;
@@ -413,5 +415,5 @@ footer a:hover {
 .navbar .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
 }
