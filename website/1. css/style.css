@@ -18,6 +18,11 @@
     --shadow: 0 8px 25px rgba(16, 42, 67, 0.09);
 }
 
+
+/* =================================
+   GLOBAL SETTINGS
+================================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -35,9 +40,10 @@ body {
     background: var(--white);
 }
 
-/* NAVIGATION */
 
-
+/* =================================
+   NAVIGATION
+================================= */
 
 .navbar {
     background: var(--white);
@@ -94,7 +100,9 @@ body {
 }
 
 
-/* HEADER AND HERO */
+/* =================================
+   HEADER AND HERO
+================================= */
 
 header {
     background:
@@ -102,14 +110,17 @@ header {
             rgba(10, 28, 46, 0.82),
             rgba(16, 42, 67, 0.78)
         ),
-url("2.%20js/1.%20images/hero-classroom.jpg");
+        url("2.%20js/1.%20images/hero-classroom.jpg");
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+
     color: var(--white);
     text-align: center;
     padding: 100px 20px;
     min-height: 420px;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -129,12 +140,19 @@ header p {
     max-width: 750px;
 }
 
-/* MAIN CONTENT */
+
+/* =================================
+   MAIN CONTENT
+================================= */
 
 main {
     max-width: 1100px;
-    margin: auto;
-    padding: 55px 25px;
+    margin: 0 auto;
+    padding: 55px 25px 25px;
+}
+
+main > :last-child {
+    margin-bottom: 0;
 }
 
 main h2 {
@@ -162,7 +180,10 @@ main li {
     margin-bottom: 8px;
 }
 
-/* CONTENT SECTIONS */
+
+/* =================================
+   CONTENT SECTIONS
+================================= */
 
 section {
     background: var(--light);
@@ -177,7 +198,10 @@ section h3 {
     color: var(--navy);
 }
 
-/* SUBJECT AND LEARNING CARDS */
+
+/* =================================
+   SUBJECT AND LEARNING CARDS
+================================= */
 
 .subject-card,
 .learning-card {
@@ -187,7 +211,8 @@ section h3 {
     padding: 22px;
     margin: 18px 0;
     box-shadow: var(--shadow);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
 .subject-card:hover,
@@ -196,7 +221,10 @@ section h3 {
     box-shadow: 0 12px 28px rgba(16, 42, 67, 0.13);
 }
 
-/* IMAGES */
+
+/* =================================
+   IMAGES
+================================= */
 
 .subject-image,
 .hero-image,
@@ -223,15 +251,12 @@ section h3 {
     margin: 18px auto;
 }
 
-/* BUTTONS AND LINKS */
+
+/* =================================
+   BUTTONS AND LINKS
+================================= */
 
 /* HERO ENROL BUTTON */
-
-
-/* HERO ENROL BUTTON */
-
-
-/* PROFESSIONAL ENROL TODAY BUTTON */
 
 .hero .enrol-btn {
     display: inline-block;
@@ -254,8 +279,6 @@ section h3 {
     border-color: #FFFFFF;
 }
 
-
-
 main a {
     display: inline-block;
     background: var(--gold);
@@ -264,7 +287,8 @@ main a {
     text-decoration: none;
     border-radius: 6px;
     font-weight: bold;
-    transition: background 0.3s ease, color 0.3s ease;
+    transition: background 0.3s ease,
+                color 0.3s ease;
 }
 
 main a:hover {
@@ -272,24 +296,17 @@ main a:hover {
     color: var(--white);
 }
 
-/* FOOTER */
+
+/* =================================
+   FOOTER
+================================= */
 
 footer {
     background: var(--navy-dark);
     color: var(--white);
     text-align: center;
     padding: 35px 20px;
-    margin-top: 40px;
-    border-top: 4px solid var(--gold);
-
-/* FOOTER */
-
-footer {
-    background: var(--navy-dark);
-    color: var(--white);
-    text-align: center;
-    padding: 40px 20px;
-    margin-top: 40px;
+    margin-top: 0;
     border-top: 4px solid var(--gold);
 }
 
@@ -329,18 +346,10 @@ footer a:hover {
     margin-top: 18px;
 }
 
-@media (max-width: 600px) {
-    footer {
-        padding: 30px 15px;
-    }
 
-    .footer-navigation {
-        line-height: 2;
-    }
-}
-
-
-/* TABLETS AND SMALLER SCREENS */
+/* =================================
+   TABLETS AND SMALLER SCREENS
+================================= */
 
 @media (max-width: 768px) {
 
@@ -369,7 +378,7 @@ footer a:hover {
     }
 
     main {
-        padding: 35px 18px;
+        padding: 35px 18px 20px;
     }
 
     main h2 {
@@ -393,7 +402,10 @@ footer a:hover {
     }
 }
 
-/* MOBILE PHONES */
+
+/* =================================
+   MOBILE PHONES
+================================= */
 
 @media (max-width: 480px) {
 
@@ -426,6 +438,10 @@ footer a:hover {
         max-width: 130px;
     }
 
+    main {
+        padding: 30px 15px 15px;
+    }
+
     section {
         padding: 20px 14px;
     }
@@ -442,22 +458,12 @@ footer a:hover {
     .learning-card {
         padding: 16px;
     }
-}
 
+    footer {
+        padding: 30px 15px;
+    }
 
-/* CONSISTENT NAVIGATION LOGO SIZE */
-
-.navbar .logo img {
-    width: auto;
-    height: 65px;
-    max-width: 180px;
-    object-fit: contain;
-    display: block;
-    flex-shrink: 0;
-}
-
-.navbar .logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
+    .footer-navigation {
+        line-height: 2;
+    }
 }
