@@ -803,3 +803,22 @@ section.homepage-cta .cta-contact a {
         text-align: center;
     }
 }
+
+/* =================================
+   FOUNDER PROFILE
+================================= */
+
+.founder-section {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    box-shadow: var(--shadow);
+}
+
+.founder-section h2 {
+    color: var(--navy);
+}
+
+.founder-section h3 {
+    color: var(--navy-light);
+}
