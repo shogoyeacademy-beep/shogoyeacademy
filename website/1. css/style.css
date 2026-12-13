@@ -468,13 +468,14 @@ footer a:hover {
     }
 }
 
+
 /* =================================
    ENROLMENT PAGE
 ================================= */
 
 .enrolment-section {
     background: var(--white);
-    padding: 30px 20px;
+    padding: 25px 0;
     margin: 0;
     border: none;
     border-radius: 0;
@@ -483,6 +484,7 @@ footer a:hover {
 .enrolment-intro {
     max-width: 800px;
     margin: 0 auto 25px;
+    padding: 0 15px;
     text-align: center;
 }
 
@@ -492,8 +494,8 @@ footer a:hover {
 }
 
 .google-form-container {
-    max-width: 800px;
     width: 100%;
+    max-width: 900px;
     margin: 0 auto;
     background: var(--white);
     border: 1px solid var(--border);
@@ -505,13 +507,14 @@ footer a:hover {
 .google-form-container iframe {
     display: block;
     width: 100%;
-    height: 1470px;
+    height: 1900px;
     border: none;
 }
 
 .enrolment-support {
     text-align: center;
     margin: 25px auto 0;
+    padding: 0 15px;
 }
 
 .enrolment-support a {
@@ -528,11 +531,16 @@ footer a:hover {
 }
 
 @media (max-width: 600px) {
+
     .enrolment-section {
-        padding: 25px 10px;
+        padding: 20px 0;
+    }
+
+    .google-form-container {
+        border-radius: 8px;
     }
 
     .google-form-container iframe {
-        height: 1600px;
+        height: 2200px;
     }
 }
