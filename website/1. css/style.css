@@ -543,6 +543,8 @@ footer a:hover {
         border-radius: 8px;
     }
 
-  .google-form-container iframe {
-    min-height: 1200px;
+   .google-form-container iframe {
+      min-height: 1200px;
+  }
+
 }
