@@ -661,28 +661,32 @@ footer a:hover {
     outline-offset: 4px;
 }
 
+
 /* =================================
-   HOMEPAGE CALL TO ACTION
+   HOMEPAGE CTA - FINAL DESIGN
 ================================= */
 
-.homepage-cta {
-    background: var(--navy);
+main > section.homepage-cta {
+    background: var(--navy-dark);
     color: var(--white);
     text-align: center;
     padding: 45px 30px;
-    border-left: 4px solid var(--gold);
+    margin: 28px 0;
+    border: none;
+    border-top: 4px solid var(--gold);
     border-radius: 12px;
+    box-shadow: var(--shadow);
 }
 
-.homepage-cta h2 {
+main > section.homepage-cta h2 {
     color: var(--white);
     margin-top: 0;
 }
 
-.homepage-cta p {
+main > section.homepage-cta p {
+    color: var(--white);
     max-width: 750px;
     margin: 12px auto 20px;
-    color: var(--white);
 }
 
 .cta-buttons {
@@ -706,11 +710,7 @@ footer a:hover {
     border: 2px solid var(--white);
 }
 
-.homepage-cta .cta-primary:hover {
-    background: var(--white);
-    color: var(--navy);
-}
-
+.homepage-cta .cta-primary:hover,
 .homepage-cta .cta-secondary:hover {
     background: var(--white);
     color: var(--navy);
@@ -730,12 +730,11 @@ footer a:hover {
 
 .homepage-cta .cta-contact a:hover {
     color: var(--white);
-    background: transparent;
 }
 
 @media (max-width: 480px) {
 
-    .homepage-cta {
+    main > section.homepage-cta {
         padding: 30px 18px;
     }
 
