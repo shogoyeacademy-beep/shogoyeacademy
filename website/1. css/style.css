@@ -660,3 +660,92 @@ footer a:hover {
     outline: 2px solid var(--gold-light);
     outline-offset: 4px;
 }
+
+/* =================================
+   HOMEPAGE CALL TO ACTION
+================================= */
+
+.homepage-cta {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 45px 30px;
+    border-left: 4px solid var(--gold);
+    border-radius: 12px;
+}
+
+.homepage-cta h2 {
+    color: var(--white);
+    margin-top: 0;
+}
+
+.homepage-cta p {
+    max-width: 750px;
+    margin: 12px auto 20px;
+    color: var(--white);
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.homepage-cta .cta-primary {
+    background: var(--gold);
+    color: var(--navy);
+    border: 2px solid var(--gold);
+}
+
+.homepage-cta .cta-secondary {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+}
+
+.homepage-cta .cta-primary:hover {
+    background: var(--white);
+    color: var(--navy);
+}
+
+.homepage-cta .cta-secondary:hover {
+    background: var(--white);
+    color: var(--navy);
+}
+
+.homepage-cta .cta-contact {
+    margin-bottom: 0;
+}
+
+.homepage-cta .cta-contact a {
+    display: inline;
+    background: transparent;
+    color: var(--gold-light);
+    padding: 0;
+    text-decoration: underline;
+}
+
+.homepage-cta .cta-contact a:hover {
+    color: var(--white);
+    background: transparent;
+}
+
+@media (max-width: 480px) {
+
+    .homepage-cta {
+        padding: 30px 18px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+    }
+
+    .cta-buttons a {
+        width: 100%;
+        text-align: center;
+    }
+
+}
