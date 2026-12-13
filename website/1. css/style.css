@@ -748,3 +748,58 @@ main > section.homepage-cta p {
     }
 
 }
+/* FINAL HOMEPAGE CTA DESIGN FIX */
+
+section.homepage-cta {
+    background: #102a43;
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 30px;
+    border-left: 4px solid #d4a72c;
+    border-radius: 12px;
+}
+
+section.homepage-cta h2 {
+    color: #ffffff;
+    margin-top: 0;
+}
+
+section.homepage-cta p {
+    color: #ffffff;
+    max-width: 750px;
+    margin: 12px auto 20px;
+}
+
+section.homepage-cta .cta-primary {
+    background: #d4a72c;
+    color: #102a43;
+    border: 2px solid #d4a72c;
+}
+
+section.homepage-cta .cta-secondary {
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+section.homepage-cta .cta-contact a {
+    color: #f2d47d;
+    background: transparent;
+    padding: 0;
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    section.homepage-cta {
+        padding: 30px 18px;
+    }
+
+    section.homepage-cta .cta-buttons {
+        flex-direction: column;
+    }
+
+    section.homepage-cta .cta-buttons a {
+        width: 100%;
+        text-align: center;
+    }
+}
