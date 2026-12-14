@@ -18,18 +18,21 @@
 </head>
 
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- NAVIGATION -->
-<nav class="navbar">
+<nav class="navbar" aria-label="Main navigation">
 
     <div class="logo">
-        <img src="1.%20css/2.%20js/1.%20images/academic-logo.png"
+        <img loading="lazy" src="1.%20css/2.%20js/1.%20images/academic-logo.png"
              alt="Shogoye Academy Logo">
 
         <span>SHOGOYE ACADEMY</span>
     </div>
 
-    <ul class="nav-links">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+
+    <ul class="nav-links" id="primary-navigation">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="subjects.html">Subjects</a></li>
@@ -55,7 +58,7 @@
 </header>
 
 
-<main>
+<main id="main-content">
 
     <!-- INTRODUCTION -->
     <section>
@@ -325,5 +328,6 @@
 
 </footer>
 
+<script src="1.%20css/2.%20js/script.js" defer></script>
 </body>
 </html>

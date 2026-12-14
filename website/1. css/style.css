@@ -877,3 +877,139 @@ section.homepage-cta .cta-contact a {
     }
 
 }
+
+
+/* =====================================================
+   SHOGOYE ACADEMY — MODERN ACCESSIBILITY & RESPONSIVE LAYER
+   Added as a progressive enhancement; existing page content
+   and Google enrolment integration are retained.
+===================================================== */
+:root {
+    --navy: #102a43;
+    --navy-dark: #081b2b;
+    --navy-light: #1c4667;
+    --gold: #d4a72c;
+    --gold-light: #f5df9b;
+    --white: #fff;
+    --light: #f5f8fc;
+    --text: #344054;
+    --muted: #667085;
+    --border: #e4eaf1;
+    --shadow: 0 12px 32px rgba(16,42,67,.09);
+    --shadow-hover: 0 18px 42px rgba(16,42,67,.15);
+}
+
+html { scroll-padding-top: 24px; }
+body { font-family: Inter, "Segoe UI", Arial, sans-serif; line-height: 1.75; }
+img { max-width: 100%; height: auto; }
+a { text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, iframe:focus-visible {
+    outline: 3px solid var(--gold); outline-offset: 4px;
+}
+.skip-link {
+    position: absolute; left: 12px; top: -60px; z-index: 1000;
+    padding: 10px 16px; background: var(--gold); color: var(--navy);
+    border-radius: 8px; font-weight: 800;
+}
+.skip-link:focus { top: 12px; }
+
+.navbar {
+    position: relative; z-index: 20; min-height: 88px;
+    padding: 12px clamp(18px, 5vw, 76px);
+    border-bottom: 3px solid var(--gold);
+    box-shadow: 0 5px 22px rgba(16,42,67,.07);
+}
+.logo { gap: 13px; font-size: clamp(16px, 1.5vw, 21px); letter-spacing: .035em; }
+.logo img { height: 60px; max-width: 150px; }
+.nav-links { gap: clamp(10px, 1.5vw, 24px); }
+.nav-links a {
+    position: relative; padding: 10px 2px; font-size: 14px;
+    transition: color .2s ease;
+}
+.nav-links a::after {
+    content: ""; position: absolute; left: 0; right: 100%; bottom: 3px;
+    height: 2px; background: var(--gold); transition: right .2s ease;
+}
+.nav-links a:hover::after, .nav-links a[aria-current="page"]::after { right: 0; }
+.nav-links a[aria-current="page"] { color: var(--navy-light); }
+.menu-toggle { display: none; }
+
+header {
+    min-height: clamp(440px, 55vw, 650px);
+    padding: clamp(72px, 9vw, 120px) 22px;
+    background-position: center 42%;
+}
+header h1 { max-width: 950px; font-size: clamp(2.1rem, 5vw, 3.65rem); letter-spacing: -.035em; }
+header h2 { max-width: 850px; color: var(--gold-light); font-size: clamp(1.15rem, 2.4vw, 1.65rem); line-height: 1.4; margin: 8px auto 14px; }
+header p { max-width: 780px; line-height: 1.8; }
+.hero-label { font-size: .78rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-light); }
+.hero-content { width: min(100%, 980px); }
+.hero .enrol-btn, .cta-primary, .cta-secondary {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 48px; padding: 12px 24px; border-radius: 8px;
+    font-weight: 800; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+.hero .enrol-btn { margin-top: 12px; background: var(--gold); border: 2px solid var(--gold); color: var(--navy-dark); }
+.hero .enrol-btn:hover, .cta-primary:hover { transform: translateY(-2px); box-shadow: 0 9px 22px rgba(0,0,0,.18); background: var(--gold-light); color: var(--navy-dark); }
+.hero-contact { margin-top: 16px; }
+.hero-contact-link { color: #fff; font-weight: 700; }
+
+main { width: min(100% - 36px, 1160px); padding: 34px 0 58px; }
+main > section { margin: 30px 0; padding: clamp(22px, 3.5vw, 42px); border: 1px solid var(--border); border-left: 4px solid var(--gold); border-radius: 16px; box-shadow: 0 6px 22px rgba(16,42,67,.035); }
+main h2 { font-size: clamp(1.45rem, 2.6vw, 2rem); line-height: 1.3; letter-spacing: -.02em; }
+main h3 { font-size: clamp(1.15rem, 2vw, 1.45rem); line-height: 1.35; }
+main p { color: var(--text); }
+.subject-card, .learning-card {
+    border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+    box-shadow: var(--shadow); margin: 18px 0;
+}
+.subject-card:hover, .learning-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+.subject-image, .content-image { border-radius: 12px; }
+main a { border-radius: 8px; }
+main a:hover { text-decoration: none; }
+
+footer { padding: 44px 20px; }
+footer a { overflow-wrap: anywhere; }
+.footer-brand { font-size: 1.25rem; font-weight: 800; }
+.footer-navigation { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; }
+
+.google-form-container { border-radius: 16px; box-shadow: var(--shadow); }
+.google-form-container iframe { width: 100%; }
+
+@media (min-width: 900px) {
+    main > section { padding: 38px 44px; }
+}
+@media (max-width: 900px) {
+    .navbar { flex-wrap: wrap; flex-direction: row; text-align: left; }
+    .logo img { height: 52px; }
+    .menu-toggle {
+        display: inline-flex; width: 46px; height: 42px; margin-left: auto;
+        flex-direction: column; justify-content: center; align-items: center; gap: 5px;
+        border: 1px solid var(--border); border-radius: 9px; background: #fff; cursor: pointer;
+    }
+    .menu-toggle span { display: block; width: 20px; height: 2px; border-radius: 2px; background: var(--navy); }
+    .nav-links {
+        display: none; flex: 0 0 100%; width: 100%; margin: 8px 0 0; padding: 10px 0 4px;
+        flex-direction: column; align-items: stretch; gap: 2px; border-top: 1px solid var(--border);
+    }
+    .nav-links.is-open { display: flex; }
+    .nav-links a { display: block; padding: 11px 12px; border-radius: 7px; }
+    .nav-links a:hover { background: var(--light); }
+    .nav-links a::after { display: none; }
+}
+@media (max-width: 520px) {
+    .navbar { padding: 10px 15px; }
+    .logo { font-size: 14px; gap: 8px; }
+    .logo img { height: 43px; max-width: 88px; }
+    header { min-height: 440px; padding: 64px 18px; }
+    header h1 { font-size: clamp(1.85rem, 9vw, 2.5rem); }
+    header p { font-size: 15px; }
+    main { width: min(100% - 28px, 1160px); padding-top: 18px; }
+    main > section { margin: 20px 0; padding: 22px 18px; }
+    .subject-card, .learning-card { padding: 18px; }
+    .google-form-container iframe { min-height: 1200px; }
+    .footer-navigation { gap: 8px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}

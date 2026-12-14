@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shogoyeacademy-beep.github.io/shogoyeacademy/sitemap.xml
