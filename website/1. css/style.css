@@ -1013,3 +1013,28 @@ footer a { overflow-wrap: anywhere; }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+/* Academy logo and homepage link */
+.logo-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none !important;
+    color: inherit;
+}
+
+.logo-link img {
+    display: block;
+    flex-shrink: 0;
+}
+
+.logo-link span {
+    text-decoration: none !important;
+    color: inherit;
+}
+
+.logo-link:hover,
+.logo-link:visited,
+.logo-link:active {
+    text-decoration: none !important;
+    color: inherit;
+}
